@@ -1,0 +1,19 @@
+{
+  "artists": [
+       { "id": 1, "name": "Jorja Smith", "genre": "R&B", "urlImg": "https://cdn-images.dzcdn.net/images/cover/08e31808c3ae00b2da41ede9297428d5/0x1900-000000-80-0-0.jpg"},
+       { "id": 2, "name": "Jonas Brothers", "genre": "Pop", "urlImg": "https://cdn-images.dzcdn.net/images/cover/a2fdba94168e48695bd5b54666818f2b/0x1900-000000-80-0-0.jpg"},
+       { "id": 3, "name": "Billie Eilish", "genre": "Pop", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReEUFKy27bTxU0KfVkre3EposAk7sSqQ0t9A&s"},
+       { "id": 4, "name": "Kings of Leon", "genre": "Rock", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4qNp9bXMWKGOQZEeDsXvrOqxBiC6zHztfqBdu-Fo5u_-kF5zjk-ZoIzVpQ4ZhXcqCTE&usqp=CAU"},
+       { "id": 5, "name": "Wallows", "genre": "Indie", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG7gOrIMk0eJktnN2-DqZ2u1g7eDavBhkAQA&s"},
+       { "id": 6, "name": "Urias", "genre": "Pop", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxjpZWP8UHaxZCQMVaGx8JaH5DsZTLdwBDdw&s"},
+       { "id": 7, "name": "Paramore", "genre": "Pop", "urlImg": "https://cdn-images.dzcdn.net/images/cover/fbad1200a62139ab0d3eda4d9260bd0d/1900x1900-000000-80-0-0.jpg"},
+       { "id": 8, "name": "Mahalia", "genre": "R&B", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS77gcGM1-vuEGVSt60v9qJTOpgPcHgcuPO_jefm6bAbVcS7MP6f3EbN22w63UVoTTlhV8&usqp=CAU"},
+       { "id": 9, "name": "Carly Rae Jepsen", "genre": "Pop", "urlImg": "https://cdn-images.dzcdn.net/images/artist/537273948f5d7a2bce98897703330ca0/1900x1900-000000-81-0-0.jpg"},
+       { "id": 10, "name": "Manu Gavassi", "genre": "Pop", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQnpKZ7gqI36o86XvQ8hl5wI_Pz5AtRUikCQ&s"},
+       { "id": 11, "name": "Taylor Swift", "genre": "Pop", "urlImg": "https://cdn-images.dzcdn.net/images/cover/c1613c3579a594bce2ebc77bccfaa4e7/1900x1900-000000-80-0-0.jpg"},
+       { "id": 12, "name": "H.E.R", "genre": "R&B", "urlImg": "https://cdn-images.dzcdn.net/images/cover/4dff56488d13d0b5e96d93d895c9624b/0x1900-000000-80-0-0.jpg"},
+       { "id": 13, "name": "Avril Lavigne", "genre": "Rock", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPf2nvFEufNmdUecurPe0v5NdJqg-rxOR6eg&s"},
+       { "id": 14, "name": "Caetano Veloso", "genre": "MPB", "urlImg": "https://cdn-images.dzcdn.net/images/artist/466d6b39a0b650f29c961a949de0fac4/1900x1900-000000-80-0-0.jpg"},
+       { "id": 15, "name": "Liniker", "genre": "Pop", "urlImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToEPZpD0GDt0h4PKmFkZAnPWaVihUQG5kHZw&s"}
+   ]
+ }

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Imersão</title>
+
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/vars.css">
+    <link rel="stylesheet" href="./styles/sidebar-footer.css">
+    <link rel="stylesheet" href="./styles/main-content.css">
+    <link rel="stylesheet" href="./styles/media-queries.css">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/solid.css"
+        integrity="sha384-Tv5i09RULyHKMwX0E8wJUqSOaXlyu3SQxORObAI08iUwIalMmN5L6AvlPX2LMoSE" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/fontawesome.css"
+        integrity="sha384-jLKHWM3JRmfMU0A5x5AkjWkw/EYfGUAGagvnfryNV3F9VqM98XiIH7VBGVoxVSc7" crossorigin="anonymous" />
+
+</head>
+
+<body>
+    <div class="sidebar">
+        <nav class="sidebar__navigation">
+            <div class="logo">
+                <a href="">
+                    <img src="./assets/logo-spotify.png" alt="Logo" />
+                </a>
+            </div>
+            <ul>
+                <li>
+                    <a href="">
+                        <span class="fa fa-home"></span>
+                        <span>Início</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <span class="fa fa-search"></span>
+                        <span>Buscar</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div class="library">
+            <div class="library__content">
+                <button class="library__button">
+                    <span class="fa fas fa-book"></span>
+                    <span>Sua biblioteca</span>
+                </button>
+                <span class="fa fa-plus"></span>
+            </div>
+            <section class="section-playlist">
+                <div class="section-playlist__content">
+                    <span class="text title">Crie sua primeira playlist</span>
+                    <span class="text subtitle">É fácil, vamos te ajudar.</span>
+                    <button class="section-playlist__button">
+                        <span>Criar</span>
+                    </button>
+                </div>
+            </section>
+            <section class="section-playlist">
+                <div class="section-playlist__content">
+                    <span class="text title">Que tal seguir um podcast novo?</span>
+                    <span class="text subtitle">Avisaremos você sobre novos episódios.</span>
+                    <button class="section-playlist__button">
+                        <span>Explorar</span>
+                    </button>
+                </div>
+            </section>
+            <div class="cookies">
+                <a href="">Cookies</a>
+            </div>
+            <div class="languages">
+                <button class="languages__button">
+                    <span class="fa fa-globe"></span>
+                    <span>Português do Brasil</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <main>
+        <div class="main-container">
+            <nav class="header__navigation">
+                <div class="navigation">
+                    <button class="arrow-left">
+                        <img src="./assets/small-left.png" alt="" />
+                    </button>
+                    <button class="arrow-right">
+                        <img src="./assets/small-right.png" alt="" />
+                    </button>
+                </div>
+                <div class="header__search">
+                    <img src="./assets/search.png" alt="" />
+                    <input id="search-input" maxlength="800" autocorrect="off" autocapitalize="off" spellcheck="false"
+                        placeholder="O que você quer ouvir?" value="" />
+                </div>
+                <div class="header__login">
+                    <button class="subscribe">Inscreva-se</button>
+                    <button class="login">Entrar</button>
+                </div>
+            </nav>
+
+            <!-- PLAYLIST -->
+            <div class="playlist-container">
+                <div id="result-playlists">
+                    <div class="playlist">
+                        <h2 class="session">Navegue por nossas seções</h2>
+                    </div>
+
+                    <!-- LIST DE CARDS -->
+                    <div class="offer__scroll-container">
+                        <div class="offer__list">
+                            <section class="offer__list-item">
+                                <!-- CARD 1 -->
+                                <a class="cards">
+                                    <div class="cards card1">
+                                        <span>This is</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 2 -->
+                                <a href="" class="cards">
+                                    <div class="cards card2">
+                                        <img src="./assets/jonas.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 3 -->
+                                <a href="" class="cards">
+                                    <div class="cards card3">
+                                        <img src="./assets/this2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 4 -->
+                                <a href="" class="cards">
+                                    <div class="cards card4">
+                                        <img src="./assets/this3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 5 -->
+                                <a class="cards">
+                                    <div class="cards card5">
+
+                                        <span>Radio</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 6 -->
+                                <a href="" class="cards">
+                                    <div class="cards card6">
+                                        <img src="./assets/station-banks.jpeg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 7 -->
+                                <a href="" class="cards">
+                                    <div class="cards card7">
+                                        <img src="./assets/station-mahalia.jpeg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 8 -->
+                                <a href="" class="cards">
+                                    <div class="cards card8">
+                                        <img src="./assets/station-nao.jpeg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 9 -->
+                                <a class="cards">
+                                    <div class="cards card9">
+                                        <span>Poscasts</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 10 -->
+                                <a href="" class="cards">
+                                    <div class="cards card10">
+                                        <img src="./assets/jout.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 11 -->
+                                <a href="" class="cards">
+                                    <div class="cards card11">
+                                        <img src="./assets/gostosas.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 12 -->
+                                <a href="" class="cards">
+                                    <div class="cards card12">
+                                        <img src="./assets/coach.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 13 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Daily Mix</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 14 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/daily1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 15 -->
+                                <a href="" class="cards">
+                                    <div class="cards card15">
+                                        <img src="./assets/daily2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 16 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/daily3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 17 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Top 50</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 18 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/global.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 19 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/brasil.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 20 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/coreia.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 43 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Track IDs</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 44 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/track1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 45 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/track2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 46 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/track3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 35 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Radar</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 36 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/radar1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 37 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/radar2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 38 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/radar3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 21 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Indie</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 22 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/indie1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 23 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/indie2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 24 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/indie4.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 25 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Pop</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 26 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/pop1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 27 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/pop2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 28 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/pop6.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 29 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>All Out</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 30 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/allout1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 31 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/allout2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 32 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/allout3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 31 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Soundtracks</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 32 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/movie1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 33 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/movie2.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 34 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/movie3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+
+                                <!-- CARD 39 -->
+                                <a class="cards">
+                                    <div class="cards card13">
+                                        <span>Nature</span>
+                                        <h1>ver mais</h1>
+                                    </div>
+                                </a>
+
+                                <!-- CARD 40 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/nature1.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 41 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/nature3.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+                                <!-- CARD 42 -->
+                                <a href="" class="cards">
+                                    <div class="cards card14">
+                                        <img src="./assets/nature4.jpg" alt="" />
+                                        <span></span>
+                                    </div>
+                                </a>
+
+
+
+                            </section>
+                        </div>
+                    </div>
+                </div>
+                <div id="result-artist" class="grid-container hidden"></div>
+
+            </div>
+        </div>
+    </main>
+    <!-- 
+    <footer class="disclaimer-premium">
+        <div class="text">
+            <p class="disclaimer-premium__title">Testar o Premium de graça</p>
+            <p class="disclaimer-premium__subtitle">
+                Inscreva-se para curtir música ilimitada e podcasts só com alguns
+                anúncios. Não precisa de cartão de crédito.
+            </p>
+        </div>
+        <div class="button">
+            <button type="button">Inscreva-se grátis</button>
+        </div>
+    </footer>
+     -->
+    <script src="script.js" type="text/javascript"></script>
+</body>
+
+</html>
